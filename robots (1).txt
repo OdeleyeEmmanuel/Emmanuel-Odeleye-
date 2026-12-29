@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://odeleyeemmanuel.github.io/Emmanuel-Odeleye-/sitemap.xml
